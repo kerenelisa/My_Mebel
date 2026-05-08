@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_Mebel - Furnitur Premium Untuk Rumah Anda</title>
+    <meta name="description" content="My_Mebel menyediakan berbagai pilihan mebel berkualitas tinggi dengan desain modern dan klasik.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo" onclick="navigateTo('home')">My_<span>Mebel</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home" onclick="navigateTo('home')">Beranda</a></li>
+                    <li><a href="#produk" onclick="navigateTo('home', 'produk')">Produk</a></li>
+                    <li><a href="#tentang" onclick="navigateTo('home', 'tentang')">Tentang Kami</a></li>
+                    <li><a href="#layanan" onclick="navigateTo('home', 'layanan')">Layanan</a></li>
+                    <li><a href="#kontak" onclick="navigateTo('home', 'kontak')">Kontak</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#dashboard" class="btn btn-outline" onclick="navigateTo('dashboard')">Dashboard</a>
+                    <a href="#profil" class="btn btn-primary" onclick="navigateTo('profil')">Profil</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-content">
+        <!-- Home View (Default) -->
+        <div id="view-home" class="view">
+            <section id="home">
+                <div class="container">
+                    <div class="hero-content" data-reveal>
+                        <p>Koleksi Eksklusif 2024</p>
+                        <h1>Kenyamanan Bertemu Estetika</h1>
+                        <p>Temukan furnitur impian Anda dengan kualitas kayu terbaik dan desain yang tak lekang oleh waktu.</p>
+                        <div class="hero-btns">
+                            <button class="btn btn-primary" onclick="navigateTo('home', 'produk')">Lihat Koleksi</button>
+                            <button class="btn btn-outline" style="border-color: white; color: white;" onclick="navigateTo('home', 'tentang')">Pelajari Lebih Lanjut</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="produk">
+                <div class="container">
+                    <div class="section-title" data-reveal>
+                        <p>Produk Kami</p>
+                        <h2>Pilihan Terbaik Untuk Anda</h2>
+                    </div>
+                    <div id="product-list" class="product-grid">
+                        <!-- Products will be injected here -->
+                    </div>
+                </div>
+            </section>
+
+            <section id="layanan" style="background: var(--bg-cream);">
+                <div class="container">
+                    <div class="section-title" data-reveal>
+                        <p>Layanan Kami</p>
+                        <h2>Apa Yang Kami Berikan</h2>
+                    </div>
+                    <div class="product-grid">
+                        <div class="card" data-reveal>
+                            <h3>Pengiriman Gratis</h3>
+                            <p>Kami mengirimkan pesanan Anda sampai ke depan pintu rumah tanpa biaya tambahan.</p>
+                        </div>
+                        <div class="card" data-reveal>
+                            <h3>Garansi 2 Tahun</h3>
+                            <p>Kepercayaan pelanggan adalah prioritas kami dengan jaminan kualitas jangka panjang.</p>
+                        </div>
+                        <div class="card" data-reveal>
+                            <h3>Desain Kustom</h3>
+                            <p>Wujudkan desain furnitur impian Anda bersama tim ahli desainer kami.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tentang">
+                <div class="container">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                        <div data-reveal>
+                            <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&q=80&w=800" alt="Tentang Kami" style="width: 100%; border-radius: 20px; box-shadow: var(--shadow);">
+                        </div>
+                        <div data-reveal>
+                            <div class="section-title" style="text-align: left; margin-bottom: 2rem;">
+                                <p>Tentang Kami</p>
+                                <h2>Kisah di Balik My_Mebel</h2>
+                            </div>
+                            <p>Berawal dari bengkel kayu kecil di tahun 1995, My_Mebel kini telah tumbuh menjadi destinasi utama bagi mereka yang mencari keanggunan dalam setiap sudut rumah.</p>
+                            <br>
+                            <p>Kami percaya bahwa setiap potong kayu memiliki cerita, dan tugas kami adalah menjadikannya mahakarya yang memberikan kenyamanan bagi keluarga Anda.</p>
+                            <br>
+                            <button class="btn btn-primary" onclick="navigateTo('home', 'kontak')">Hubungi Kami</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kontak">
+                <div class="container">
+                    <div class="section-title" data-reveal>
+                        <p>Kontak Kami</p>
+                        <h2>Mari Terhubung</h2>
+                    </div>
+                    <div class="card" style="max-width: 800px; margin: 0 auto;" data-reveal>
+                        <form onsubmit="event.preventDefault(); alert('Pesan Anda telah terkirim!');">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                                <input type="text" placeholder="Nama Lengkap" style="padding: 1rem; border-radius: 10px; border: 1px solid #ddd;" required>
+                                <input type="email" placeholder="Email" style="padding: 1rem; border-radius: 10px; border: 1px solid #ddd;" required>
+                            </div>
+                            <textarea placeholder="Pesan Anda" rows="5" style="width: 100%; padding: 1rem; border-radius: 10px; border: 1px solid #ddd; margin-bottom: 1rem;" required></textarea>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Kirim Pesan</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Dashboard View -->
+        <div id="view-dashboard" class="view" style="display: none;">
+            <div class="container view-container">
+                <div class="section-title">
+                    <h2>Dashboard</h2>
+                    <p>Ringkasan Aktivitas Anda</p>
+                </div>
+                <div class="product-grid">
+                    <div class="card">
+                        <h3>Pesanan Aktif</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--primary-light);">2</p>
+                    </div>
+                    <div class="card">
+                        <h3>Total Belanja</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--primary-light);">Rp 15.200.000</p>
+                    </div>
+                    <div class="card">
+                        <h3>Voucher Tersedia</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--primary-light);">5</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Rekomendasi Untuk Anda</h3>
+                    <div id="recommendations" class="product-grid" style="margin-top: 1rem;">
+                        <!-- JS inject -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profil View -->
+        <div id="view-profil" class="view" style="display: none;">
+            <div class="container view-container">
+                <div class="card" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                    <div style="width: 120px; height: 120px; background: var(--bg-cream); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 3rem; color: var(--primary-dark);">JD</div>
+                    <h2>John Doe</h2>
+                    <p>john.doe@example.com</p>
+                    <hr style="margin: 2rem 0; opacity: 0.1;">
+                    <div style="text-align: left;">
+                        <p><strong>Alamat:</strong> Jl. Mawar No. 123, Jakarta</p>
+                        <p><strong>Telepon:</strong> +62 812 3456 7890</p>
+                        <p><strong>Member Sejak:</strong> Januari 2023</p>
+                    </div>
+                    <button class="btn btn-outline" style="margin-top: 2rem; width: 100%;">Edit Profil</button>
+                    <button class="btn btn-primary" style="margin-top: 1rem; width: 100%;" onclick="navigateTo('riwayat')">Lihat Riwayat Pembelian</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Purchase Page View -->
+        <div id="view-pembelian" class="view" style="display: none;">
+            <div class="container view-container">
+                <div class="section-title">
+                    <h2>Halaman Pembelian</h2>
+                </div>
+                <div id="checkout-item" class="card" style="display: flex; gap: 2rem; align-items: center;">
+                    <!-- JS inject -->
+                </div>
+                <div class="card">
+                    <h3>Detail Pengiriman</h3>
+                    <form onsubmit="event.preventDefault(); completePurchase();">
+                        <div style="margin-bottom: 1rem;">
+                            <label>Alamat Lengkap</label>
+                            <input type="text" value="Jl. Mawar No. 123, Jakarta" style="width: 100%; padding: 1rem; border-radius: 10px; border: 1px solid #ddd; margin-top: 0.5rem;">
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <label>Metode Pembayaran</label>
+                            <select style="width: 100%; padding: 1rem; border-radius: 10px; border: 1px solid #ddd; margin-top: 0.5rem;">
+                                <option>Transfer Bank</option>
+                                <option>Kartu Kredit</option>
+                                <option>E-Wallet</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.2rem;">Konfirmasi Pembelian</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Purchase History View -->
+        <div id="view-riwayat" class="view" style="display: none;">
+            <div class="container view-container">
+                <div class="section-title">
+                    <h2>Riwayat Pembelian</h2>
+                </div>
+                <div id="history-list">
+                    <!-- JS inject -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">My_<span>Mebel</span></div>
+                    <p>Furnitur berkualitas tinggi untuk menciptakan kehangatan di rumah Anda.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#" onclick="navigateTo('home')">Beranda</a></li>
+                        <li><a href="#" onclick="navigateTo('home', 'produk')">Produk</a></li>
+                        <li><a href="#" onclick="navigateTo('home', 'layanan')">Layanan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Bantuan</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Ikuti Kami</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 My_Mebel. All Rights Reserved. Dibuat dengan penuh dedikasi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
